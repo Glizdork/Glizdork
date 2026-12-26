@@ -15,6 +15,4 @@ I’d appreciate your support.
 
 ### What I'm Building
 - **[Tokype](https://github.com/Glizdork/Tokype)** — Interpreted programming language with its own AST optimizer.
-
-- **My LLM** — coming soon
 ---
